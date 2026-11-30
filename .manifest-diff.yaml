@@ -1,6 +1,6 @@
 version: 1
 targets:
-  - name: payment-demo
+  - name: payment-dev
     type: kustomize
     application: payment
     environment: dev
@@ -15,7 +15,7 @@ targets:
     application: payment
     environment: prod
     path: apps/payment/overlays/prod
-  - name: wallet-demo
+  - name: wallet-dev
     type: kustomize
     application: wallet
     environment: dev
