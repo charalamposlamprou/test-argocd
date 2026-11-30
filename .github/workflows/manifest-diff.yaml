@@ -11,4 +11,4 @@ jobs:
       contents: read
       actions: read
       pull-requests: write
-    uses: charalamposlamprou/kubernetes-manifest-semantic-diff/.github/workflows/manifest-diff.yaml@60c9375dd7ebbbc90cc1377696b698c850db890a
+    uses: charalamposlamprou/kubernetes-manifest-semantic-diff/.github/workflows/manifest-diff.yaml@501e6b6d6a0ffe80bc6595aa322528a2cb07e25f
