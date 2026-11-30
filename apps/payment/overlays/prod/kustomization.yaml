@@ -4,7 +4,6 @@ namespace: demo-prod
 resources:
   - ../../base
   - disruption-budget.yaml
-  - credentials.yaml
 replicas:
   - name: payment-api
     count: 4
